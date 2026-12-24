@@ -1,0 +1,1 @@
+import{n}from"./util-uvxq9TJ5.js";import{a,c,i,l,n as e,o,r,s,t}from"./body-CQDYXmRd.js";export{t as COP,e as KID,r as MEN,n as PI,i as WOMEN,a as goto,o as live,s as person,c as remove,l as sooty};

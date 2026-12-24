@@ -1,0 +1,17 @@
+cars.glb and cat.glb are made from these models, licensed CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Changes: merged, simplified, resized, recoloured.
+
+- "80 American Sedan - Low poly model" by DanielZhabotinsky
+  https://sketchfab.com/3d-models/892b2684fb37442299bfad9222cf331c
+- "'80s Generic USA Station wagon - Low poly model" by DanielZhabotinsky
+  https://sketchfab.com/3d-models/aa0becb6e854422596cac6b21bf79787
+- "80s Generic midsize sedan - Low poly model" by DanielZhabotinsky
+  https://sketchfab.com/3d-models/e2678da920cc4be68dbc193727919ffb
+- "Old Taxicab - Low poly model" by DanielZhabotinsky
+  https://sketchfab.com/3d-models/9e8f92a215784f3d8aaaaeab1bef54c4
+- "City Compact '95 - Low poly model" by DanielZhabotinsky
+  https://sketchfab.com/3d-models/122a22d210234596ad23623588d0d166
+- "Sleeping Cat On The Bed 1 - 3D scan" by albentan2012
+  https://sketchfab.com/3d-models/ae07a741be6944e8ba5e2657069d3aaf
+
+Everything else in this folder: Poly Haven (https://polyhaven.com), CC0.

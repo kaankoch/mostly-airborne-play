@@ -1,0 +1,1 @@
+var e={mode:`title`,scene:`title`,seat:!1,film:null,clock:0,sound:!0,calm:!1,invert:!1,loose:!1,ac:null,out:null,stats:{bags:0,wrongBags:0,broken:0,right:0,wrong:0,let:[],cat:!1}};export{e as t};
