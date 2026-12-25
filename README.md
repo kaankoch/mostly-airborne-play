@@ -9,5 +9,5 @@ A first-person airport game. Load the bags, check the tickets, then fly the plan
 - People: Microsoft Rocketbox, MIT (`people/LICENSE.txt`)
 - Cars by DanielZhabotinsky and cat by albentan2012, CC BY 4.0, changed (`props/LICENSE.txt`)
 - Plants, boxes and textures: Poly Haven, CC0
-- Sounds: made with ElevenLabs
+- Sound effects: made with ElevenLabs. Voices: Microsoft neural voices
 - three.js and cannon-es, MIT
